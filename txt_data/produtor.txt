@@ -1,0 +1,16 @@
+[Número de registros]
+2
+[Registros]
+1
+Fazenda Santa Clara
+Sul de Minas
+(35) 99999-1111
+1250
+true
+2
+Sítio Pedra Azul
+Montanhas do Espírito Santo
+(27) 98888-2222
+1050
+false
+
