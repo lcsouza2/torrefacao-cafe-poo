@@ -1,5 +1,8 @@
 package com.torrefacao.model;
 
+import java.util.ArrayList;
+import java.util.List;
+
 /**
  *
  * @author lcsouza2
@@ -127,5 +130,16 @@ public class Produtor implements Entidade {
                        this.getFaixaAltitude(),
                        this.getPossuiCertificacao() ? "Sim" : "Não"
                );
+    }
+    
+    public List<String> toStringList() {
+        ArrayList<String> produtor = new ArrayList<String>();
+        produtor.add(Integer.toString(this.id));
+        produtor.add(this.nome);
+        produtor.add(this.regiao);
+        produtor.add(this.telefone);
+        produtor.add(Integer.toString(this.altitudeMetros));
+        produtor.add(Boolean.toString(this.possuiCertificacao));
+        return produtor;
     }
 }
